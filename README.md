@@ -1,4 +1,4 @@
-# 平台币插件 (MianyuCoin)
+# 平台币插件 (MianyuCoin)用户QQ群:1078449311
 
 **插件标识: `MianyuCoin`（目录 `mianyu_coin`，命名空间 `addon\mianyu_coin`，数据表前缀 `addon_mianyu_coin_`）。**
 
